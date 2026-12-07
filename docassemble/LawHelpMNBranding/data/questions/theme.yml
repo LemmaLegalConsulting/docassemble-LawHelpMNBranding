@@ -4,6 +4,7 @@ comment: |
   Assets belong to this package; no copies are needed in consuming interviews.
 features:
   bootstrap theme: LawHelpMNBranding_custom.css
+  css: LawHelpMNBranding_controls.css
 ---
 objects:
 - al_logo: DAStaticFile.using(filename="LawHelpMN2x_002_resized.png", alt_text="LawHelpMN")

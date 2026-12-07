@@ -1,0 +1,7 @@
+/* Docassemble 1.10.18 reserves 2rem before choice label text, but its
+   icon inherits the theme's much larger button padding. Keep the icon
+   inside that reserved gutter, matching the earlier checkbox layout. */
+.da-field-checkbox > input.da-to-labelauty[type="checkbox"] + label.dalabelauty::before,
+input.da-to-labelauty[type="radio"] + label.dalabelauty::before {
+  left: 0.625rem;
+}
